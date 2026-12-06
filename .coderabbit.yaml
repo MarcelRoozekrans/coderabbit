@@ -34,9 +34,13 @@ reviews:
       instructions: |
         The interaction contract, generated from the code by the product's
         own script and checked by its CI. Do not comment on wording or
-        formatting. Do flag a pull request that changes the public API,
-        HTTP endpoints, CLI commands, MCP tools or settings without a
-        matching change here.
+        formatting.
+    - path: "src/**"
+      instructions: |
+        When this change alters what the product offers to the outside
+        (public API, HTTP endpoints, CLI commands, MCP tools or settings)
+        and the repository has a docs/contract/ folder, check that the pull
+        request also changes docs/contract/ (ADR-262 in product-line).
   auto_review:
     enabled: true
     drafts: false
